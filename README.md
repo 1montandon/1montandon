@@ -33,6 +33,6 @@
 
 ###
 <div align="left">
- <img height="180em" src="https://github-stats-extended.vercel.app/api?username=1montandon&include_all_commits=true&theme=dark"/>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=1montandon&langs_count=7&theme=dark"/>
+ <img height="180em" src="https://github-stats-extended.vercel.app/api?username=1montandon&show_icons=true&theme=dark&include_all_commits=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=1montandon&layout=compact&langs_count=7&theme=dark"/>
 </div>
