@@ -6,9 +6,25 @@ I build web applications and APIs while studying Internet Systems. My public wor
 
 ## Technologies
 
-- **Languages:** TypeScript, JavaScript, Python, HTML, CSS
-- **Web:** Node.js, Express, Vue
-- **Data:** PostgreSQL, MySQL, Prisma
+### Languages
+
+TypeScript, JavaScript, Python, HTML, CSS
+
+### Frontend
+
+Vue
+
+### Backend
+
+Node.js, Express
+
+### Databases
+
+PostgreSQL, MySQL, Prisma
+
+### Infrastructure & Networking
+
+Docker, Linux, VPS hosting, Networking
 
 ## Contact
 
