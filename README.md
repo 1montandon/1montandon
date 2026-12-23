@@ -1,10 +1,10 @@
-﻿# $ whoami
+﻿# Eduardo Montandon
 
 <samp>
 
-- Software developer and Internet Systems student
-- Working at Ayamo Foods
-- TypeScript, JavaScript, Python, HTML, CSS, Vue, Node.js, Express, PostgreSQL, MySQL, Prisma, Docker, Linux, VPS hosting, and Networking
+- internet systems student and software developer
+- working at Ayamo Foods
+- TypeScript, Python, Node.js, PostgreSQL, Docker and VPS hosting
 
 </samp>
 
